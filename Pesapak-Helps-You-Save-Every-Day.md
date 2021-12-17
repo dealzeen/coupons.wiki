@@ -4,7 +4,7 @@ People love online shopping because they can review, compare, and buy the items 
 
 Online shopping has become a primary necessity in the Middle East, where shoppers are largely more comfortable ordering online, finding products of their choice at discounts via coupons & promo codes. You can now order your favorite products from your favorite stores anytime, anywhere, from fashion to groceries to electronics.
 
-How do Coupon Codes work?
+### How do Coupon Codes work?
 
 You get a code from a program made up of letters and numbers. When shopping online, use your coupon code at checkout to discount your total.
 
@@ -25,6 +25,7 @@ You can get Pesapak services globally, including Dubai, Abu Dhabi, Sharjah, Riya
 ### Pesapak vs. Other Coupon Sites - What's the difference?
 
 We've been offering coupon codes, offers, & deals for years - and we've been the most popular coupon site in UAE, KSA & other countries for convenient savings. We always want you to enjoy the best protection and keep our hearts serving up the best deals on everything. But guess what? You can make an effortless choice and enjoy special offers from Noon, Amazon, Namshi, H&M, [Max Fashion Coupon Code](https://pesapak.com/store/max-fashion-coupon/), 6th Street, Ounass, [ForHer Coupon code](https://pesapak.com/store/for-her-coupon/), and other brands by using our exclusive discount coupons.
+![Forher coupon code](https://pesapak.com/wp-content/uploads/2021/12/4988.jpeg)
 
 Our website features a user-friendly interface with smooth navigation and information in easy access for our mobile users and a uniquely adapted mobile experience that facilitates online shopping on a personal level. Every day, we reinvent our offers and validate them to ensure that you spend your time wisely when you come to Pesapak.
 
